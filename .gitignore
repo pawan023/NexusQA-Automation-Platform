@@ -1,0 +1,23 @@
+# IDE files
+.idea/
+*.iml
+
+# Maven build output
+target/
+
+# Test execution artifacts
+logs/
+reports/
+screenshots/
+
+# TestNG output
+test-output/
+
+# Extent Reports
+extent-reports/
+
+# macOS specific files
+.DS_Store
+
+# Windows specific files
+Thumbs.db
